@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="popup.css" />
+  <title>Premium Nahi Lunga</title>
+</head>
+<body>
+  <div class="container">
+    <h3>Premium Nahi Lunga</h3>
+    <label for="speed">Playback speed: <span id="speedVal">1x</span></label>
+    <input id="speed" type="range" min="1" max="4" step="0.1" />
+    <div class="buttons">
+      <button id="save">Save</button>
+      <button id="setNow">Apply to active tab</button>
+    </div>
+    <small>Max 4x</small>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

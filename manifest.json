@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Premium Nahi Lunga",
+  "version": "1.0",
+  "description": "Block YouTube ads + speed control up to 4x",
+  "icons": {
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
+
+
